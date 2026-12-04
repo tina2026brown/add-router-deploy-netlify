@@ -1,0 +1,11 @@
+nav ul {
+  display: flex;
+  /* optional, row is the default */
+  flex-direction: row;
+  /* space between links */
+  gap: 1.5rem;
+  /* removes the bullets */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
